@@ -1,5 +1,7 @@
 Welcome to the JIStudent wiki!
 
+Everything is provided as it is without warranty. Use it at your risk.
+
 This project was fully explained in the video series below.
 https://www.youtube.com/watch?v=xM15GOag0bI&list=PLUyYwyJA_WfS6lsZEOzF-Wi6hD6x_mcgQ
 
